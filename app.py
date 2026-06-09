@@ -262,4 +262,4 @@ if analyze_btn:
 
 # ── Footer ────────────────────────────────────────────────────
 st.markdown("---")
-st.markdown('<div class="footer">CharacterLens · Mika Rafael Ketaren (NIM: 2233220013) · Class VI-C · FBS UNIMED · 2026</div>', unsafe_allow_html=True)
+st.markdown('<div class="footer">CharacterLens ·</div>', unsafe_allow_html=True)
